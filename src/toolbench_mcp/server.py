@@ -1,4 +1,4 @@
-"""FastMCP 3.1 — ToolBench workflow helper tools."""
+"""FastMCP 3.1 - ToolBench workflow helper tools."""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ GuideOperation = Literal[
 
 @mcp.tool()
 async def toolbench_guide(operation: GuideOperation) -> dict[str, Any]:
-    """TOOLBENCH_GUIDE — Curated ToolBench context for agents (links, rescoring, comparisons).
+    """TOOLBENCH_GUIDE - Curated ToolBench context for agents (links, rescoring, comparisons).
 
     PORTMANTEAU RATIONALE: One entry point so clients avoid tool sprawl; operations are discrete
     static lookups (no network I/O).
@@ -74,7 +74,7 @@ async def toolbench_guide(operation: GuideOperation) -> dict[str, Any]:
         return {
             "success": True,
             "result": (
-                "Arcade.dev ships an MCP runtime / integrations platform (Gmail, Slack, GitHub, …) — "
+                "Arcade.dev ships an MCP runtime / integrations platform (Gmail, Slack, GitHub, …) - "
                 "see docs: MCP clients overview and quickstart 'Call tools in IDE/MCP clients'. "
                 "That product is optional: use it when you need those hosted tools with Arcade auth. "
                 "It does not replace reading your ToolBench report or running your own server tests. "
